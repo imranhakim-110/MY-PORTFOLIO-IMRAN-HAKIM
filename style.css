@@ -16,7 +16,7 @@ body.gelap {
   --tint: rgba(241, 235, 221, 0.08);
 }
 
-/* ---------- 2. Base ---------- */
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; font-size: 100%; }
 body {
@@ -36,7 +36,6 @@ img, video { max-width: 100%; }
 .skip { position: absolute; left: -999px; top: 8px; z-index: 300; background: var(--oren); color: var(--gelap); padding: 8px 16px; border-radius: 8px; }
 .skip:focus { left: 8px; }
 
-/* ---------- 3. Top bar (clock, search, accessibility) ---------- */
 .topbar { background: var(--gelap); color: var(--terang); font-size: 0.9rem; border-bottom: 1px solid rgba(241, 235, 221, 0.2); }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; padding-top: 6px; padding-bottom: 6px; }
 .jam { opacity: 0.9; }
@@ -55,7 +54,6 @@ img, video { max-width: 100%; }
 }
 .alat button:hover, .alat button[aria-pressed="true"] { background: var(--oren); color: var(--gelap); border-color: var(--oren); }
 
-/* ---------- 4. Navigation ---------- */
 .nav { position: sticky; top: 0; z-index: 50; background: var(--krim); border-bottom: 1px solid var(--garis); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 12px; padding-bottom: 12px; }
 .logo { display: flex; align-items: center; gap: 10px; font-family: var(--tulis); font-size: 1.7rem; line-height: 1; }
@@ -66,7 +64,6 @@ img, video { max-width: 100%; }
 .menu a:hover { border-color: var(--garis); }
 .menu a.active { border-color: var(--oren); }
 
-/* ---------- 5. Buttons ---------- */
 .btn {
   display: inline-block; cursor: pointer;
   font-family: var(--tulis); font-size: 1.2rem; line-height: 1.5;
@@ -78,13 +75,12 @@ img, video { max-width: 100%; }
 .btn.ghost { background: transparent; color: var(--terang); border-color: rgba(241, 235, 221, 0.6); margin-left: 10px; }
 .btn.ghost:hover { background: var(--terang); color: var(--gelap); }
 
-/* ---------- 6. Hero (Home) ---------- */
 .hero-wrap { padding: 0 24px; }
 .hero {
   margin: 24px auto 0; max-width: 1080px; min-height: 62vh;
   display: flex; flex-direction: column; justify-content: center;
   padding: 48px 40px; color: var(--terang); border-radius: 20px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("images/spiderman.jpg");
+  background-image: url("images/spiderman.jpg");
   background-color: var(--gelap);
   background-size: cover; background-position: center; background-repeat: no-repeat;
 }
@@ -94,7 +90,6 @@ img, video { max-width: 100%; }
 .hero p { max-width: 520px; min-height: 1.7em; margin-bottom: 26px; font-size: 1.15rem; }
 .kursor { color: var(--oren); animation: kedip 1s steps(1) infinite; }
 
-/* ---------- 7. Sections and cards (Home) ---------- */
 .seksyen { padding: 56px 0 24px; }
 .seksyen h2, .judul h1 { font-family: var(--tulis); font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
 .seksyen > .wrap > p { margin-top: 4px; opacity: 0.85; }
@@ -125,7 +120,6 @@ img, video { max-width: 100%; }
 a.luar { text-decoration: underline; text-decoration-color: var(--oren); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a.luar::after { content: " \2197"; color: var(--oren); }
 
-/* ---------- 8. Inner page heading + in-page links (anchors) ---------- */
 .judul { padding: 56px 0 6px; }
 .judul small { font-size: 1rem; opacity: 0.7; }
 .judul h1 { font-size: clamp(2.6rem, 7vw, 4.2rem); }
@@ -134,7 +128,6 @@ a.luar::after { content: " \2197"; color: var(--oren); }
 .dalam a { font-size: 0.95rem; border: 2px solid var(--garis); border-radius: 999px; padding: 1px 16px; transition: background 0.2s, border-color 0.2s, color 0.2s; }
 .dalam a:hover { background: var(--oren); border-color: var(--oren); color: var(--gelap); }
 
-/* ---------- 9. Text blocks: formatting, lists, pre ---------- */
 .blok { padding: 36px 0 10px; }
 .blok h2 { font-family: var(--tulis); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.1; margin-bottom: 12px; }
 .blok h2::after { content: ""; display: block; width: 48px; height: 4px; margin-top: 6px; background: var(--oren); border-radius: 2px; }
@@ -159,7 +152,7 @@ pre {
   font-family: "Courier New", Consolas, monospace; font-size: 0.95rem; line-height: 1.7;
 }
 
-/* ---------- 10. Table ---------- */
+
 .jadual-wrap { margin-top: 12px; overflow-x: auto; border: 2px solid var(--hijau); border-radius: 16px; }
 .jadual { width: 100%; min-width: 580px; border-collapse: collapse; }
 .jadual caption { caption-side: top; text-align: left; padding: 14px 18px 10px; background: var(--tint); font-family: var(--tulis); font-size: 1.5rem; }
@@ -173,7 +166,6 @@ pre {
 .lencana { display: inline-block; padding: 0 12px; font-size: 0.9rem; background: var(--tint); border: 1px solid var(--garis); border-radius: 999px; }
 .lencana.kini { background: var(--oren); color: var(--gelap); border-color: var(--oren); }
 
-/* ---------- 11. Education / Experience cards ---------- */
 .list { display: grid; gap: 30px; padding: 30px 0 40px; }
 .item {
   display: grid; grid-template-columns: 110px 1fr; gap: 24px; align-items: center;
@@ -196,7 +188,6 @@ pre {
 .exp-gambar.satu img { aspect-ratio: 16 / 9; }
 .exp-gambar figcaption { padding: 8px 4px 0; font-size: 1rem; opacity: 0.85; }
 
-/* ---------- 12. Family ---------- */
 .fam { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px; padding: 30px 0 70px; }
 .fam .kad { text-align: center; padding: 16px 16px 24px; }
 .fam .foto { aspect-ratio: 4 / 5; overflow: hidden; background: var(--oren); border: 4px solid var(--terang); border-radius: 14px; box-shadow: 0 6px 14px rgba(19, 53, 50, 0.18); }
@@ -206,7 +197,6 @@ pre {
 .fam .kad p { display: inline-block; background: var(--oren); color: var(--gelap); padding: 2px 16px; border-radius: 999px; font-size: 1rem; opacity: 1; }
 .fam .kad.saya { outline: 3px solid var(--oren); outline-offset: -3px; }
 
-/* ---------- 13. Gallery: photos + video bento ---------- */
 .sub-judul { font-family: var(--tulis); font-weight: 400; font-size: 2rem; margin-top: 34px; }
 .galeri { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; padding: 16px 0 30px; }
 .galeri figure { margin: 0; }
@@ -230,7 +220,6 @@ pre {
 }
 .vcard figcaption span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--oren); color: var(--gelap); font-size: 0.9rem; }
 
-/* ---------- 14. Biodata ---------- */
 .split { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding: 30px 0 30px; align-items: start; }
 .potret { position: relative; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; overflow: hidden; background: var(--gelap); color: var(--oren); border-radius: 20px; font-family: var(--tulis); font-size: 7rem; }
 .potret img { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; }
@@ -238,7 +227,6 @@ pre {
 .spek .r:first-child { border-top: 1px solid var(--garis); }
 .spek dt { font-family: var(--tulis); font-size: 1.2rem; }
 
-/* ---------- 15. Site map ---------- */
 .cari-besar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding-top: 18px; }
 .cari-besar input { flex: 1 1 260px; max-width: 420px; font: inherit; color: var(--hijau); background: var(--tint); border: 2px solid var(--garis); border-radius: 999px; padding: 6px 20px; }
 .cari-besar input:focus { border-color: var(--oren); outline: none; }
@@ -248,7 +236,6 @@ pre {
 .peta-laman > li > a { font-family: var(--tulis); font-size: 1.5rem; }
 .peta-laman small { opacity: 0.8; }
 
-/* ---------- 16. Footer, toast, back-to-top ---------- */
 .footer { background: var(--gelap); color: var(--terang); margin-top: 30px; padding: 36px 0 24px; }
 .footer .atas { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 .footer .besar { font-family: var(--tulis); font-size: 2rem; }
@@ -264,11 +251,10 @@ pre {
 .naik.show { opacity: 1; pointer-events: auto; }
 .naik:hover { transform: translateY(-3px); }
 
-/* ---------- 17. Animations ---------- */
 @keyframes muncul { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @keyframes kedip { 50% { opacity: 0; } }
 
-/* ---------- 18. Text-only mode (accessibility) ---------- */
+
 body.teks img, body.teks video, body.teks audio { display: none !important; }
 body.teks .hero { background-image: none; }
 body.teks .item { grid-template-columns: 1fr; }
@@ -277,12 +263,12 @@ body.teks .potret, body.teks .fam .foto, body.teks .galeri .thumb, body.teks .pe
 body.teks .vcard { aspect-ratio: auto; box-shadow: none; }
 body.teks .vcard figcaption { position: static; }
 
-/* ---------- 19. Motion preference ---------- */
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
-/* ---------- 20. Responsive ---------- */
+
 @media (max-width: 760px) {
   .hero { padding: 36px 24px; min-height: 52vh; }
   .btn.ghost { margin: 10px 10px 0 0; }
