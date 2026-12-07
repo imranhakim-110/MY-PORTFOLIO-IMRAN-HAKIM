@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site map and search for the MY PORTFOLIO website.">
+  <title>MY PORTFOLIO | Site Map</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<a class="skip" href="#kandungan">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <div id="date"></div>
+<div id="time"></div>
+    <form class="cari" action="sitemap.html" method="get" role="search">
+      <label class="sr" for="q">Search this website</label>
+      <input id="q" type="search" name="q" placeholder="Search this site...">
+    </form>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">My Portfolio</a>
+    <nav class="menu" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="biodata.html">Biodata</a>
+      <a href="education.html">Education</a>
+      <a href="experience.html">Experience</a>
+      <a href="family.html">Family</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </div>
+</header>
+
+<main id="kandungan" class="wrap">
+  <div class="judul"><small>Find your way</small><h1>Site Map</h1></div>
+
+  <form class="cari-besar" id="borang-cari" role="search">
+    <label for="cari">Search pages:</label>
+    <input id="cari" type="search" placeholder="Try: pizza, uitm, video, family...">
+  </form>
+  <p id="hasil" aria-live="polite"></p>
+
+  <ul class="marker peta-laman" id="senarai-laman">
+    <li data-kata="home welcome diary map links music audio greeting notification clock">
+      <a href="index.html">Home</a> <small>- welcome, map, links and music</small>
+      <ul>
+        <li><a href="index.html#peta-seksyen">Explore the Map</a></li>
+        <li><a href="index.html#pautan">Links I Like</a></li>
+        <li><a href="index.html#muzik">Music</a></li>
+      </ul>
+    </li>
+    <li data-kata="biodata personal information name birth gender race address phone email contact profile">
+      <a href="biodata.html">Biodata</a> <small>- personal information and contact</small>
+      <ul>
+        <li><a href="biodata.html#maklumat">Personal Info</a></li>
+        <li><a href="biodata.html#tentang">About Me</a></li>
+        <li><a href="biodata.html#profil">Quick Profile</a></li>
+        <li><a href="biodata.html#hubungi">Contact Me</a></li>
+      </ul>
+    </li>
+    <li data-kata="education school university uitm primary secondary study table journey">
+      <a href="education.html">Education</a> <small>- schools, journey and summary table</small>
+      <ul>
+        <li><a href="education.html#sekolah">Schools</a></li>
+        <li><a href="education.html#urutan">My Learning Journey</a></li>
+        <li><a href="education.html#ringkasan">Summary Table</a></li>
+      </ul>
+    </li>
+    <li data-kata="experience work job pizza maker intern internship mmu skills social media">
+      <a href="experience.html">Experience</a> <small>- pizza maker, internship and skills</small>
+      <ul>
+        <li><a href="experience.html#kerja">Work</a></li>
+        <li><a href="experience.html#kemahiran">Skills I Gained</a></li>
+      </ul>
+    </li>
+    <li data-kata="family father mother sister brother parents siblings">
+      <a href="family.html">Family</a> <small>- my beloved family</small>
+    </li>
+    <li data-kata="gallery photos pictures videos trip memories">
+      <a href="gallery.html">Gallery</a> <small>- photos and videos</small>
+      <ul>
+        <li><a href="gallery.html#foto">Photos</a></li>
+        <li><a href="gallery.html#video">Videos</a></li>
+      </ul>
+    </li>
+  </ul>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="atas">
+      <div class="besar">SEE YOU !<span>!</span></div>
+      <nav class="pautan" aria-label="Footer menu"><a href="index.html">Home</a><a href="biodata.html">Biodata</a><a href="education.html">Education</a><a href="experience.html">Experience</a><a href="family.html">Family</a><a href="gallery.html">Gallery</a></nav>
+    </div>
+    <div class="tarikh">Created: 21 November 2026 &middot; Last updated: 7 December 2026 &middot; Author: <a href="biodata.html#hubungi">Muhamad Imran Hakim</a></div>
+    <div class="hak">&copy; 2026 Imran Hakim &middot; <a href="sitemap.html">Site Map</a> &middot; <a href="#top">Back to top &uarr;</a></div>
+  </div>
+</footer>
+
+<button type="button" class="naik" id="naik" aria-label="Back to top">&uarr;</button>
+<script src="js/script.js"></script>
+</body>
+</html>
