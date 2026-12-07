@@ -80,7 +80,7 @@ img, video { max-width: 100%; }
   margin: 24px auto 0; max-width: 1080px; min-height: 62vh;
   display: flex; flex-direction: column; justify-content: center;
   padding: 48px 40px; color: var(--terang); border-radius: 20px;
-  background-image: url("images/spiderman.jpg");
+  background-image: url("Images/spiderman.jpg");
   background-color: var(--gelap);
   background-size: cover; background-position: center; background-repeat: no-repeat;
 }
